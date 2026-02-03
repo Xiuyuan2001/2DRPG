@@ -1,0 +1,216 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\unity\\2D RPG\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|D:\\unity\\2D RPG\\assets\\scripts\\items \u0026 inventory\\inventoryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\items \u0026 inventory\\inventoryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|D:\\unity\\2D RPG\\assets\\scripts\\items \u0026 inventory\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\items \u0026 inventory\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|D:\\unity\\2D RPG\\assets\\scripts\\ui\\ui_itemslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\ui_itemslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|d:\\unity\\2d rpg\\assets\\scripts\\items \u0026 inventory\\itemdata_equipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\items \u0026 inventory\\itemdata_equipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|D:\\unity\\2D RPG\\assets\\scripts\\items \u0026 inventory\\itemdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\items \u0026 inventory\\itemdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|D:\\unity\\2D RPG\\assets\\scripts\\ui\\ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\ui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|D:\\unity\\2D RPG\\assets\\scripts\\ui\\ui_craftslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\ui_craftslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|D:\\unity\\2D RPG\\assets\\scripts\\entity\\player\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\entity\\player\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|D:\\unity\\2D RPG\\assets\\scripts\\save and load\\savemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\save and load\\savemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|D:\\unity\\2D RPG\\assets\\scripts\\save and load\\gamedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\save and load\\gamedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|D:\\unity\\2D RPG\\assets\\scripts\\save and load\\isavemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\save and load\\isavemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|D:\\unity\\2D RPG\\assets\\scripts\\save and load\\filedatahandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{575CFB57-3C26-B9A1-7D51-61557CF69D6D}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\save and load\\filedatahandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ItemData_Equipment.cs",
+              "DocumentMoniker": "D:\\unity\\2D RPG\\Assets\\Scripts\\Items \u0026 Inventory\\ItemData_Equipment.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Items \u0026 Inventory\\ItemData_Equipment.cs",
+              "ToolTip": "D:\\unity\\2D RPG\\Assets\\Scripts\\Items \u0026 Inventory\\ItemData_Equipment.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Items \u0026 Inventory\\ItemData_Equipment.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAowIwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T09:13:08.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UI_CraftSlot.cs",
+              "DocumentMoniker": "D:\\unity\\2D RPG\\Assets\\Scripts\\UI\\UI_CraftSlot.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\UI_CraftSlot.cs",
+              "ToolTip": "D:\\unity\\2D RPG\\Assets\\Scripts\\UI\\UI_CraftSlot.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UI\\UI_CraftSlot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T08:35:23.661Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UI.cs",
+              "DocumentMoniker": "D:\\unity\\2D RPG\\Assets\\Scripts\\UI\\UI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\UI.cs",
+              "ToolTip": "D:\\unity\\2D RPG\\Assets\\Scripts\\UI\\UI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UI\\UI.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAYwAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T08:33:57.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UI_ItemSlot.cs",
+              "DocumentMoniker": "D:\\unity\\2D RPG\\Assets\\Scripts\\UI\\UI_ItemSlot.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\UI_ItemSlot.cs",
+              "ToolTip": "D:\\unity\\2D RPG\\Assets\\Scripts\\UI\\UI_ItemSlot.cs",
+              "RelativeToolTip": "Assets\\Scripts\\UI\\UI_ItemSlot.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAArwCQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T08:27:54.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InventoryItem.cs",
+              "DocumentMoniker": "D:\\unity\\2D RPG\\Assets\\Scripts\\Items \u0026 Inventory\\InventoryItem.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Items \u0026 Inventory\\InventoryItem.cs",
+              "ToolTip": "D:\\unity\\2D RPG\\Assets\\Scripts\\Items \u0026 Inventory\\InventoryItem.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Items \u0026 Inventory\\InventoryItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T08:46:43.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ItemData.cs",
+              "DocumentMoniker": "D:\\unity\\2D RPG\\Assets\\Scripts\\Items \u0026 Inventory\\ItemData.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Items \u0026 Inventory\\ItemData.cs",
+              "ToolTip": "D:\\unity\\2D RPG\\Assets\\Scripts\\Items \u0026 Inventory\\ItemData.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Items \u0026 Inventory\\ItemData.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAxwCYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T08:16:31.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Inventory.cs",
+              "DocumentMoniker": "D:\\unity\\2D RPG\\Assets\\Scripts\\Items \u0026 Inventory\\Inventory.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Items \u0026 Inventory\\Inventory.cs",
+              "ToolTip": "D:\\unity\\2D RPG\\Assets\\Scripts\\Items \u0026 Inventory\\Inventory.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Items \u0026 Inventory\\Inventory.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwCcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T08:11:30.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Player.cs",
+              "DocumentMoniker": "D:\\unity\\2D RPG\\Assets\\Scripts\\Entity\\Player\\Player.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Entity\\Player\\Player.cs",
+              "ToolTip": "D:\\unity\\2D RPG\\Assets\\Scripts\\Entity\\Player\\Player.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Entity\\Player\\Player.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T08:11:06.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GameData.cs",
+              "DocumentMoniker": "D:\\unity\\2D RPG\\Assets\\Scripts\\Save and Load\\GameData.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Save and Load\\GameData.cs",
+              "ToolTip": "D:\\unity\\2D RPG\\Assets\\Scripts\\Save and Load\\GameData.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Save and Load\\GameData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T07:33:36.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FileDataHandler.cs",
+              "DocumentMoniker": "D:\\unity\\2D RPG\\Assets\\Scripts\\Save and Load\\FileDataHandler.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Save and Load\\FileDataHandler.cs",
+              "ToolTip": "D:\\unity\\2D RPG\\Assets\\Scripts\\Save and Load\\FileDataHandler.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Save and Load\\FileDataHandler.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAgwE4AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T03:13:11.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ISaveManager.cs",
+              "DocumentMoniker": "D:\\unity\\2D RPG\\Assets\\Scripts\\Save and Load\\ISaveManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Save and Load\\ISaveManager.cs",
+              "ToolTip": "D:\\unity\\2D RPG\\Assets\\Scripts\\Save and Load\\ISaveManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Save and Load\\ISaveManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T03:06:59.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SaveManager.cs",
+              "DocumentMoniker": "D:\\unity\\2D RPG\\Assets\\Scripts\\Save and Load\\SaveManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Save and Load\\SaveManager.cs",
+              "ToolTip": "D:\\unity\\2D RPG\\Assets\\Scripts\\Save and Load\\SaveManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Save and Load\\SaveManager.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwGcAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-26T03:04:50.83Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
